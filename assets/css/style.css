@@ -471,3 +471,10 @@ body { font-size: 1.0625rem; font-weight: 300; -webkit-font-smoothing: antialias
 
 /* Card borders. */
 .card, .why li, .panel { border-color: rgba(255, 255, 255, .1); }
+
+/* ---------- Heading font: Montserrat, heavy ---------- */
+#main h1, #main h2, #main h3, .footer h2 { font-family: "Montserrat", var(--font-head); font-weight: 700; }
+#main h1, #main h2 { font-weight: 800; }
+
+/* Small screens: more space above "Your Property. Our Priority." */
+@media (max-width: 899.98px) { .hero + .section { padding-top: 88px; } }
