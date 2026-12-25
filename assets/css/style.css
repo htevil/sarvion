@@ -366,7 +366,7 @@ body { font-size: 1.0625rem; font-weight: 300; -webkit-font-smoothing: antialias
 
 /* ---------- Why Choose: centred cards with icon badges ---------- */
 .why { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; list-style: none; margin: 0; padding: 0; }
-.why li { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 0; padding: 20px 15px; border: 1px solid var(--border); background: linear-gradient(160deg, #24262B 0%, #0b0b0d 70%, #0c0c0e 100%); }
+.why li { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 0; padding: 20px 15px; border: 1px solid var(--border); background: linear-gradient(160deg, #242424 0%, #1a1a1a 60%, #0c0c0e 100%); }
 .why .icon { box-sizing: border-box; flex: none; width: 60px; height: 60px; padding: 14px; border: 1px solid rgba(198, 164, 92, .45); border-radius: 50%; background: rgba(198, 164, 92, .1); color: var(--gold); }
 .why h3 { margin: 0 0 8px; font-size: 1.125rem; }
 .why p { margin: 0; font-size: 1rem; color: var(--silver); }
@@ -448,3 +448,26 @@ body { font-size: 1.0625rem; font-weight: 300; -webkit-font-smoothing: antialias
 
 /* ---------- Full logo image (shield and name) ---------- */
 .footer .logo img { width: 210px; height: auto; }
+
+/* ---------- Section headings: silver gradient ---------- */
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  #main h2 { background-image: linear-gradient(100deg, #9A9DA3 0%, #D9DBDE 30%, #FFFFFF 50%, #D9DBDE 70%, #9A9DA3 100%); }
+}
+
+/* Homepage headline: solid colour, no gradient. */
+#main .hero h1 { background: none; color: var(--text); }
+
+/* ---------- Smaller service cards ---------- */
+.card__body { padding: 20px 18px; }
+.card__body > .icon { width: 32px; height: 32px; margin-bottom: 12px; }
+#main .card__body h3 { font-size: 1.125rem; margin-bottom: 8px; }
+.card__body p { font-size: .9375rem; }
+@media (min-width: 768px) and (max-width: 1099.98px) { .grid-services { max-width: 760px; margin-left: auto; margin-right: auto; } }
+@media (min-width: 1100px) { .grid-services { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } .card__img img { aspect-ratio: 4 / 3; } }
+@media (max-width: 767.98px) { .grid-services { max-width: 420px; margin-left: auto; margin-right: auto; } }
+
+/* More room in the first section after the hero. */
+.hero + .section { padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); }
+
+/* Card borders. */
+.card, .why li, .panel { border-color: rgba(255, 255, 255, .1); }
