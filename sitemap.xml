@@ -3,5 +3,10 @@
   <url><loc>{{DOMAIN}}/</loc></url>
   <url><loc>{{DOMAIN}}/about.html</loc></url>
   <url><loc>{{DOMAIN}}/services.html</loc></url>
+  <url><loc>{{DOMAIN}}/commercial-security.html</loc></url>
+  <url><loc>{{DOMAIN}}/construction-site-security.html</loc></url>
+  <url><loc>{{DOMAIN}}/mobile-patrol.html</loc></url>
+  <url><loc>{{DOMAIN}}/cctv-solutions.html</loc></url>
   <url><loc>{{DOMAIN}}/contact.html</loc></url>
+  <url><loc>{{DOMAIN}}/privacy.html</loc></url>
 </urlset>

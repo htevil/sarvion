@@ -3,29 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact Sarvion | Security Guards in {{CITY}}</title>
-<meta name="description" content="Call {{PHONE}} or send a message for a free security quote in {{CITY}}, {{PROVINCE_CODE}}.">
+<title>Contact Us &amp; Request a Quote | Sarvion Security Group</title>
+<meta name="description" content="Request a security quote from Sarvion Security Group for properties in Calgary and surrounding communities.">
 <link rel="canonical" href="{{DOMAIN}}/contact.html">
 <link rel="icon" type="image/png" href="assets/images/favicon.png">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<meta name="theme-color" content="#101010">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_CA">
-<meta property="og:site_name" content="Sarvion">
-<meta property="og:title" content="Contact Sarvion | Security Guards in {{CITY}}">
-<meta property="og:description" content="Call {{PHONE}} or send a message for a free security quote in {{CITY}}, {{PROVINCE_CODE}}.">
+<meta property="og:site_name" content="Sarvion Security Group">
+<meta property="og:title" content="Contact Us &amp; Request a Quote | Sarvion Security Group">
+<meta property="og:description" content="Request a security quote from Sarvion Security Group for properties in Calgary and surrounding communities.">
 <meta property="og:url" content="{{DOMAIN}}/contact.html">
-<meta property="og:image" content="{{DOMAIN}}/assets/images/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Contact Sarvion | Security Guards in {{CITY}}">
-<meta name="twitter:description" content="Call {{PHONE}} or send a message for a free security quote in {{CITY}}, {{PROVINCE_CODE}}.">
-<meta name="twitter:image" content="{{DOMAIN}}/assets/images/og-image.jpg">
+<meta property="og:image" content="{{DOMAIN}}/assets/image/logo.png">
+<meta name="twitter:card" content="summary">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&family=Manrope:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add('js');</script>
 <script src="assets/js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
@@ -34,24 +30,18 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": "{{DOMAIN}}/#business",
-  "name": "Sarvion",
+  "name": "Sarvion Security Group",
   "url": "{{DOMAIN}}/",
   "telephone": "{{PHONE_LINK}}",
   "email": "{{EMAIL}}",
-  "image": "{{DOMAIN}}/assets/images/og-image.jpg",
+  "image": "{{DOMAIN}}/assets/image/logo.png",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "{{STREET_ADDRESS}}",
-    "addressLocality": "{{CITY}}",
-    "addressRegion": "{{PROVINCE_CODE}}",
-    "postalCode": "{{POSTAL_CODE}}",
+    "addressLocality": "Calgary",
+    "addressRegion": "AB",
     "addressCountry": "CA"
   },
-  "areaServed": [
-    "{{SERVICE_AREAS}}"
-  ],
-  "openingHours": "{{OFFICE_HOURS}}",
-  "sameAs": []
+  "areaServed": "Calgary and surrounding communities"
 }
 </script>
 <script type="application/ld+json">
@@ -78,18 +68,11 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="topbar">
-  <div class="container">
-    <p><a href="tel:{{PHONE_LINK}}">Need security now? Call {{PHONE}}</a></p>
-    <!-- Social links {{SOCIAL_LINKS}}: add a <div class="topbar__social"> here with one link per network that was provided, each with an aria-label and an inline SVG icon. -->
-  </div>
-</div>
-
 <header class="header">
   <div class="container header__inner">
     <a class="logo" href="index.html">
       <img src="assets/images/logo-shield.png" width="134" height="160" alt="">
-      <span>Sarvion</span>
+      <span>Sarvion<small>Security Group</small></span>
     </a>
     <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <div class="nav-backdrop"></div>
@@ -97,24 +80,23 @@
       <button class="nav__close" type="button" aria-label="Close menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html">About Sarvion</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
       <div class="nav__extra">
-        <a class="nav__phone" href="tel:{{PHONE_LINK}}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> {{PHONE}}</a>
-        <a class="btn btn--primary" href="contact.html">Get a Free Quote</a>
+        <a class="nav__phone" href="tel:{{PHONE_LINK}}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> {{PHONE}}</a>
+        <a class="btn btn--primary" href="contact.html#quote">Request a Quote</a>
       </div>
     </nav>
-    <a class="btn btn--primary header__cta" href="contact.html">Get a Free Quote</a>
+    <a class="btn btn--primary header__cta" href="contact.html#quote">Request a Quote</a>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
 <section class="band banner">
-  <img class="band__img" src="assets/images/page-banner.webp" srcset="assets/images/page-banner-960.webp 960w, assets/images/page-banner.webp 1920w" sizes="100vw" width="1920" height="500" alt="" fetchpriority="high">
   <div class="container">
-    <h1>Contact Sarvion</h1>
+    <h1>Contact / Request a Quote</h1>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -124,69 +106,86 @@
   </div>
 </section>
 
-<iframe class="map" src="https://maps.google.com/maps?q={{STREET_ADDRESS}}%2C%20{{CITY}}%2C%20{{PROVINCE_CODE}}&amp;output=embed" title="Map showing the Sarvion office at {{STREET_ADDRESS}}, {{CITY}}, {{PROVINCE_CODE}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-<div class="container contact">
-  <section class="contact__details">
-    <h2 class="heading">Contact Details</h2>
-    <p>Call us any time for urgent coverage, or send a message for quotes and general questions.</p>
-    <ul class="details">
-        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><strong>Phone</strong><a href="tel:{{PHONE_LINK}}">{{PHONE}}</a></span></li>
-        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3.500 6 8.500 7 8.500-7"/></svg></span><span><strong>Email</strong><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></span></li>
-        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><span><strong>Address</strong>{{STREET_ADDRESS}}, {{CITY}}, {{PROVINCE_CODE}} {{POSTAL_CODE}}</span></li>
-        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg></span><span><strong>Office hours</strong>{{OFFICE_HOURS}}</span></li>
-        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 14h3v5H5a1 1 0 0 1-1-1zM20 14h-3v5h2a1 1 0 0 0 1-1zM17 19c0 1.500-2 2-4 2"/></svg></span><span><strong>Dispatch</strong>24 hours a day, 7 days a week</span></li>
-    </ul>
-  </section>
-
-  <section class="contact__form">
-    <h2 class="heading">Get in Touch</h2>
-    <form id="contact-form" data-form action="{{FORM_ENDPOINT}}" method="post"
-        data-success="Thank you. Your message has been sent and we will reply within one business day."
-        data-error="Your message could not be sent. Please try again or call {{PHONE}}.">
+<section class="section">
+  <div class="container contact">
+    <div class="contact__details">
+      <h2 class="heading">Contact Details</h2>
+      <ul class="details">
+        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><strong>Phone</strong><a href="tel:{{PHONE_LINK}}">{{PHONE}}</a></span></li>
+        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></span><span><strong>Email</strong><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></span></li>
+        <li><span class="ring"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><strong>Service area</strong>Calgary and surrounding communities, subject to service availability and operational coverage.</span></li>
+      </ul>
+      <h3>What happens next</h3>
+      <p>We review your location, risks, coverage needs and requested schedule, then follow up with you. A written proposal describes the service scope, schedule and pricing.</p>
+    </div>
+    <div class="form-box" id="quote">
+      <h2 class="heading">Request a Quote</h2>
+      <form id="quote-form" data-form action="{{FORM_ENDPOINT}}" method="post"
+        data-success="Thank you. Your enquiry has been sent. We will review it and follow up with you."
+        data-error="Your enquiry could not be sent. Please try again or call {{PHONE}}.">
         <div class="hp" aria-hidden="true">
-          <label for="contact-form-website">Leave this field empty</label>
-          <input id="contact-form-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          <label for="website">Leave this field empty</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
         </div>
         <div class="field">
-          <label for="c-name">Full name*</label>
-          <input id="c-name" name="name" type="text" required autocomplete="name" aria-describedby="c-name-error">
-          <span class="error" id="c-name-error" aria-live="polite"></span>
+          <label for="q-name">Full name*</label>
+          <input type="text" id="q-name" name="name" required autocomplete="name" aria-describedby="q-name-error">
+          <span class="error" id="q-name-error" aria-live="polite"></span>
         </div>
         <div class="field">
-          <label for="c-email">Email*</label>
-          <input id="c-email" name="email" type="email" required autocomplete="email" aria-describedby="c-email-error">
-          <span class="error" id="c-email-error" aria-live="polite"></span>
+          <label for="q-company">Company / organization <span class="optional">(optional)</span></label>
+          <input type="text" id="q-company" name="company" autocomplete="organization" aria-describedby="q-company-error">
+          <span class="error" id="q-company-error" aria-live="polite"></span>
         </div>
         <div class="field">
-          <label for="c-phone">Phone*</label>
-          <input id="c-phone" name="phone" type="tel" required autocomplete="tel" aria-describedby="c-phone-error">
-          <span class="error" id="c-phone-error" aria-live="polite"></span>
+          <label for="q-email">Business email*</label>
+          <input type="email" id="q-email" name="email" required autocomplete="email" aria-describedby="q-email-error">
+          <span class="error" id="q-email-error" aria-live="polite"></span>
         </div>
         <div class="field">
-          <label for="c-service">Service needed</label>
-          <select id="c-service" name="service" aria-describedby="c-service-error">
+          <label for="q-phone">Phone number*</label>
+          <input type="tel" id="q-phone" name="phone" required autocomplete="tel" aria-describedby="q-phone-error">
+          <span class="error" id="q-phone-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="q-location">Property location or community*</label>
+          <input type="text" id="q-location" name="location" required aria-describedby="q-location-error">
+          <span class="error" id="q-location-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="q-service">Type of service required*</label>
+          <select id="q-service" name="service" required aria-describedby="q-service-error">
             <option value="">Choose a service</option>
             <option value="commercial">Commercial Security</option>
             <option value="construction">Construction Site Security</option>
-            <option value="residential">Residential Security</option>
-            <option value="event">Event Security</option>
-            <option value="patrol">Mobile Patrol</option>
-            <option value="cctv">CCTV Monitoring</option>
+            <option value="patrol">Mobile Patrol Services</option>
+            <option value="cctv">CCTV &amp; Surveillance Solutions</option>
+            <option value="unsure">Not sure yet</option>
           </select>
-          <span class="error" id="c-service-error" aria-live="polite"></span>
+          <span class="error" id="q-service-error" aria-live="polite"></span>
         </div>
         <div class="field">
-          <label for="c-message">Message*</label>
-          <textarea id="c-message" name="message" rows="4" required aria-describedby="c-message-error"></textarea>
-          <span class="error" id="c-message-error" aria-live="polite"></span>
+          <label for="q-start">Requested start date <span class="optional">(optional)</span></label>
+          <input type="date" id="q-start" name="start_date" aria-describedby="q-start-error">
+          <span class="error" id="q-start-error" aria-live="polite"></span>
         </div>
-      <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Yes, send me security tips and offers by email from Sarvion. I can unsubscribe at any time.</span></label>
-      <button class="btn btn--primary" type="submit">Send Message</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </section>
-</div>
+        <div class="field">
+          <label for="q-schedule">Preferred coverage schedule <span class="optional">(optional)</span></label>
+          <input type="text" id="q-schedule" name="schedule" aria-describedby="q-schedule-error">
+          <span class="error" id="q-schedule-error" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="q-details">Additional details <span class="optional">(optional)</span></label>
+          <textarea id="q-details" name="details" aria-describedby="q-details-error" rows="4"></textarea>
+          <span class="error" id="q-details-error" aria-live="polite"></span>
+        </div>
+        <button class="btn btn--primary" type="submit">Request a Quote</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="small">The information you enter is used to respond to your enquiry. See our <a href="privacy.html">Privacy Policy</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <div class="notice"><div class="container"><p>In an emergency, call 911 first.</p></div></div>
 </main>
@@ -194,46 +193,47 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div>
-      <h2>About <span>Us</span></h2>
-      <p>Sarvion provides licensed security guards, mobile patrols and monitoring for businesses and communities in {{CITY}} and surrounding areas. Licence number: {{LICENCE_NUMBER}}</p>
+      <a class="logo footer__logo" href="index.html">
+        <img src="assets/images/logo-web.png" width="440" height="345" alt="Sarvion Security Group" loading="lazy">
+      </a>
+      <p>Security solutions for commercial properties, construction sites and businesses in Calgary and surrounding communities.</p>
     </div>
     <div>
-      <h2>Contact <span>Us</span></h2>
-      <address>{{STREET_ADDRESS}}<br>{{CITY}}, {{PROVINCE_CODE}} {{POSTAL_CODE}}</address>
+      <h2>Contact</h2>
       <ul>
         <li><a href="tel:{{PHONE_LINK}}">{{PHONE}}</a></li>
         <li><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+        <li>Calgary, Alberta</li>
       </ul>
     </div>
     <div>
-      <h2>Quick <span>Links</span></h2>
+      <h2>Quick Links</h2>
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html">About Sarvion</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </div>
     <div>
-      <h2>Our <span>Services</span></h2>
+      <h2>Services</h2>
       <ul>
-        <li><a href="services.html#commercial">Commercial Security</a></li>
-        <li><a href="services.html#construction">Construction Site Security</a></li>
-        <li><a href="services.html#residential">Residential Security</a></li>
-        <li><a href="services.html#event">Event Security</a></li>
-        <li><a href="services.html#patrol">Mobile Patrol</a></li>
-        <li><a href="services.html#cctv">CCTV Monitoring</a></li>
+        <li><a href="commercial-security.html">Commercial Security</a></li>
+        <li><a href="construction-site-security.html">Construction Site Security</a></li>
+        <li><a href="mobile-patrol.html">Mobile Patrol Services</a></li>
+        <li><a href="cctv-solutions.html">CCTV &amp; Surveillance Solutions</a></li>
       </ul>
     </div>
   </div>
   <div class="copyright">
-    <div class="container"><p>&copy; <span data-year>2026</span> Sarvion. All rights reserved.</p></div>
+    <div class="container"><p>&copy; <span data-year>2026</span> Sarvion Security Group. All rights reserved.</p></div>
   </div>
 </footer>
 
 <div class="bottom-bar">
-  <a class="btn btn--call" href="tel:{{PHONE_LINK}}">Call Now</a>
-  <a class="btn btn--primary" href="contact.html">Free Quote</a>
+  <a class="btn btn--ghost" href="tel:{{PHONE_LINK}}">Call Now</a>
+  <a class="btn btn--primary" href="contact.html#quote">Request a Quote</a>
 </div>
 </body>
 </html>
